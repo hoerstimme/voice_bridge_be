@@ -90,20 +90,11 @@ In addition to STS with ElevenLabs, this branch also includes:
 
 ## 🪪 License
 
-The software is released under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/),  
-which permits noncommercial use, modification, and distribution.
+Released under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/) (full text in [LICENSE](LICENSE)). This is a source-available license, not an OSI-approved open-source license.
 
-That means:
-
-- ✅ You can **view, clone, and modify** the code for **personal, academic, or research use**.
-- 🚫 You **cannot use, sell, or integrate** this code in **commercial applications**.
+- ✅ You may **use, modify and share** the code for **noncommercial purposes**, including personal use, research, education, and charitable or public institutions.
+- 🚫 You **cannot use, sell, or integrate** it in **commercial applications**.
 - 🧠 You must **include this license** in any copies or derivatives.
-
-For commercial or partnership inquiries, please contact:  
-📧 ps@sinceare.com
-
-See the full license text at:  
-🔗 [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/)
 
 ## 🏢 Ownership
 
